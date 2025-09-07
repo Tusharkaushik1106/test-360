@@ -1,0 +1,24 @@
+[
+  {
+    "id": "tawang-festival",
+    "monasteryId": "tawang",
+    "name": "Tawang Festival",
+    "date": "2025-10-20",
+    "description": "Cultural performances, mask dances, and local traditions at Tawang."
+  },
+  {
+    "id": "hemis-festival",
+    "monasteryId": "hemis",
+    "name": "Hemis Tsechu",
+    "date": "2025-07-05",
+    "description": "Annual Tsechu festival with cham dances and vibrant rituals."
+  },
+  {
+    "id": "losar",
+    "monasteryId": "namdroling",
+    "name": "Losar (Tibetan New Year)",
+    "date": "2026-02-27",
+    "description": "New year celebrations with prayers and community gatherings."
+  }
+]
+

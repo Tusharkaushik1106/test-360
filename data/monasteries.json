@@ -1,0 +1,30 @@
+[
+  {
+    "id": "tawang",
+    "name": "Tawang Monastery",
+    "location": "Tawang, Arunachal Pradesh, India",
+    "description": "One of the largest monasteries in India, known for its beautiful setting in the Himalayas.",
+    "images": ["/monasteries/tawang-1.jpg"],
+    "events": ["tawang-festival"],
+    "panorama": "monasteries/tawang/4096px-Laon_Cathedral_Interior_360x180,_Picardy,_France_-_Diliff.webp"
+  },
+  {
+    "id": "hemis",
+    "name": "Hemis Monastery",
+    "location": "Ladakh, India",
+    "description": "Famous for the annual Hemis festival and rich collection of ancient relics.",
+    "images": ["/monasteries/hemis-1.jpg"],
+    "events": ["hemis-festival"],
+    "video": "/monasteries/hemis/VR _⛩️🌦️ GONJANG MONASTERY 360° VIEW GANGTOK SIKKIM INDIA _ 4K.mp4"
+  },
+  {
+    "id": "namdroling",
+    "name": "Namdroling Monastery",
+    "location": "Bylakuppe, Karnataka, India",
+    "description": "Also known as the Golden Temple, it is an important center for Buddhist learning.",
+    "images": ["/monasteries/namdroling-1.jpg"],
+    "events": ["losar"],
+    "streetView": { "lat": 12.430888214803126, "lng": 75.96696633744496, "heading": 0, "pitch": 0 }
+  }
+]
+
